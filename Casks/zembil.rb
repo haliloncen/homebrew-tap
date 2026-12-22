@@ -1,6 +1,6 @@
 cask "zembil" do
-  version "1.0.0"
-  sha256 "c3cb8b80798fbcb41a8336a1ba114d613f5ce8897748d15ec3041403bbd7956c"
+  version "1.0.1"
+  sha256 "e78b55fc4db082ced95d8fbceeabce0e9452adfe6041cbd925c3b455661a0fae"
 
   url "https://github.com/haliloncen/zembil/releases/download/v#{version}/Zembil-#{version}.dmg"
   name "Zembil"

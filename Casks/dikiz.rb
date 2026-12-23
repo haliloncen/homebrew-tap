@@ -1,6 +1,6 @@
 cask "dikiz" do
-  version "1.0.0"
-  sha256 "e4775a14ef5e4071853d9df22aa646be9658bd712630b0f43642ea8e33bdb2b0"
+  version "1.1.0"
+  sha256 "b9bc9944b7d0f84249915ae33af555eefcdd05ed3e69fb1cd5f6d2e1903aee0d"
 
   url "https://github.com/haliloncen/dikiz/releases/download/v#{version}/Dikiz-#{version}.dmg"
   name "Dikiz"
